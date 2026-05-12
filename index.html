@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro  de Compañeros</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <header class="main-header">
+            <h1>Registro de Compañeros</h1>
+            <div class="stats">
+                <span id="count-total">0</span> contactos
+            </div>
+        </header>
+
+        <section class="form-card">
+            <form action="guardar.php" method="POST" id="main-form">
+                <div class="grid">
+                    <input type="text" name="nombre" id="in-nombre" placeholder="Nombre completo" required>
+                    <input type="text" name="puesto" id="in-puesto" placeholder="Puesto / Rol">
+                </div>
+                <div class="grid">
+                    <input type="tel" name="telefono" id="in-tel" placeholder="Teléfono">
+                    <input type="email" name="email" id="in-email" placeholder="Correo electrónico">
+                </div>
+                <button type="submit" class="btn-add">Guardar Compañero</button>
+            </form>
+        </section>
+
+        <div id="list-container"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
